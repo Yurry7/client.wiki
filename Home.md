@@ -1,6 +1,6 @@
 Caspar CG CRN (Corona edition)
 
-[Русский](https://github.com/Yurry7/client/wiki#%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82)
+[Русский](https://github.com/Yurry7/client/wiki#Привет)
 ## Hello!
 
 This version of the client, Caspar CG CRN, is made for use in live news production on a small regional TV broadcaster.
