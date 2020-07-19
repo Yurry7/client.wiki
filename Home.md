@@ -1,6 +1,7 @@
 Caspar CG CRN (Corona edition)
 
 [Русский](https://github.com/Yurry7/client/wiki#Привет)
+
 ## Hello!
 
 This version of the client, Caspar CG CRN, is made for use in live news production on a small regional TV broadcaster.
@@ -22,6 +23,7 @@ The client was tested only on Windows 10 x64 OS.
 
 
 [English](https://github.com/Yurry7/client/wiki#hello)
+
 ## Привет!
 
 Эта версия клиента, Caspar CG CRN, сделана для использования в производстве живых новостей, на небольшом региональном телеканале.
