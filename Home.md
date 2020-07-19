@@ -1,6 +1,7 @@
-####Caspar CG CRN (Corona edition)
+Caspar CG CRN (Corona edition)
+
 [Русский](#привет!)
-#####Hello!
+## Hello!
 
 This version of the client, Caspar CG CRN, is made for use in live news production on a small regional TV broadcaster.
 It differs in the presence of additional indicators: current time, playlist (rundown) duration and remaining time counter.
@@ -21,7 +22,7 @@ The client was tested only on Windows 10 x64 OS.
 
 
 [English](#hello!)
-##### Привет!
+## Привет!
 
 Эта версия клиента, Caspar CG CRN, сделана для использования в производстве живых новостей, на небольшом региональном телеканале.
 Она отличается наличием дополнительных индикаторов: текущего времени, длительности плейлиста и счётчика оставшегося времени.
