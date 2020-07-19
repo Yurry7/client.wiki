@@ -21,7 +21,7 @@ The client was tested only on Windows 10 x64 OS.
 
 
 
-[English](https://github.com/Yurry7/client/wiki#hello!)
+[English](https://github.com/Yurry7/client/wiki#hello)
 ## Привет!
 
 Эта версия клиента, Caspar CG CRN, сделана для использования в производстве живых новостей, на небольшом региональном телеканале.
